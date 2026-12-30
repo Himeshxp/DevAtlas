@@ -1,0 +1,17 @@
+.simLab{margin:24px 0;border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:clamp(14px,3vw,24px);font-size:15px;line-height:1.5}
+.simLab h3{margin:6px 0;font-size:21px}
+.simLab>small{color:var(--purple);font-weight:600}
+.simLab p{margin:8px 0 16px}
+.simLab label,.simHeading,.simNav{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.simLab label,.simHeading{justify-content:space-between}
+.simLab label{font-weight:600}
+.simLab select{min-width:0;max-width:100%;background:var(--bg)}
+.simFrame{padding:16px;margin:16px 0;background:var(--bg);border-radius:12px}
+.simFrame dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,112px),1fr));gap:8px;margin:16px 0}
+.simFrame dl div{background:var(--soft);padding:10px;border-radius:9px;overflow-wrap:anywhere}
+.simFrame dt{font-size:13px;color:var(--muted)}
+.simFrame dd{margin:4px 0;color:var(--purple);font-weight:600}
+.simFrame p{margin:4px 0}
+.simNav button:disabled{opacity:.45;cursor:default}
+.simNav button:last-child{margin-left:auto}
+.simLab button,.simLab select{min-height:42px}
