@@ -1,0 +1,10 @@
+.preview/
+.edgepreview/
+screen*.png
+dist/
+node_modules/
+
+*.log
+*.class
+labs/catalog/target/
+labs/java/tasks.tsv
